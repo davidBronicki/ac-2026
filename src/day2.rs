@@ -1,6 +1,4 @@
 use std::collections::HashMap;
-use std::fs::File;
-use std::io::{self, BufRead, BufReader};
 
 fn lights_to_ints(lights: String) -> Result<Vec<i8>, String> {
     let cmap = HashMap::from([
