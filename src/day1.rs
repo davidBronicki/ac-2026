@@ -15,7 +15,7 @@ fn load_data(path: &str) -> io::Result<Vec<u64>> {
 }
 
 fn sorted_counts() -> Result<Vec<(u64, u64)>, String> {
-    let data = load_data("day1.txt").map_err(|e| e.to_string())?;
+    let data = load_data("inputs/day1.txt").map_err(|e| e.to_string())?;
 
     let mut counts: HashMap<u64, u64> = HashMap::new();
     for id in data {
@@ -45,7 +45,7 @@ mod tests {
     use super::*;
     #[test]
     fn test_day1_load_data() -> io::Result<()> {
-        let _result = load_data("day1.txt")?;
+        let _result = load_data("inputs/day1.txt")?;
         Ok(())
     }
     #[test]

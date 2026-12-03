@@ -30,11 +30,11 @@ fn part1_work(spots: Vec<i8>) -> u64 {
 }
 
 fn part1() -> Result<u64, String> {
-    Ok(part1_work(load_data("day2.txt")?))
+    Ok(part1_work(load_data("inputs/day2.txt")?))
 }
 
 fn part2() -> Result<u64, String> {
-    let mut spots: Vec<_> = load_data("day2.txt")?
+    let mut spots: Vec<_> = load_data("inputs/day2.txt")?
         .into_iter()
         .map(|e| if e == 0 { 6 } else { e })
         .collect();
@@ -48,7 +48,7 @@ mod tests {
     use super::*;
     #[test]
     fn test_load_data() -> Result<(), String> {
-        let result = load_data("day2.txt")?;
+        let result = load_data("inputs/day2.txt")?;
         println!("{:?}", result);
         Ok(())
     }
