@@ -6,3 +6,4 @@ edition = "2024"
 [dependencies]
 ndarray = "0.17.2"
 good_lp = { version = "1.15", default-features = false, features = ["highs"] }
+itertools = "0.15.0"
