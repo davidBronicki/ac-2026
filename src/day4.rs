@@ -1,5 +1,3 @@
-use ndarray::{Array1, Array2};
-
 fn load_data() -> Vec<String> {
     let all = std::fs::read_to_string("inputs/day4.txt").expect("");
     all.split("\n").map(|s| s.to_string()).collect()
