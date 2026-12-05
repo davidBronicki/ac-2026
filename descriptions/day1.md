@@ -1,6 +1,6 @@
-# Day 1:
+# Day 1: Dusty Shed
 
-## Dusty Shed
+## Part 1
 
 "So, you know how we've been having such bad weather?" The Elf's hat is almost blown off her head as she leads you further into the outskirts of the North Pole complex. "The planes haven't been able to fly for a while, which means we're getting quite low on supplies. If we don't get new parts soon, we won't have time to make all the presents for Christmas!"
 

@@ -1,6 +1,6 @@
-# Day 3
+# Day 3: Foggy Forest
 
-## Foggy Forest
+## Part 1
 
 The train comes to a stop in a large, misty forest. The Elves are here for petrichor, and they need the highest quality petrichor possible. The best petrichor comes from natural forests, but the Elves are having trouble remembering whether this part of the forest is natural or artificial.
 

@@ -1,6 +1,6 @@
-# Day 4:
+# Day 4: Perilous Pier
 
-## Perilous Pier
+# Part 1
 
 The ever-growing train slowly rolls to a stop near an array of shipping containers at the top secret North Pole port. Although these containers surely hold many useful things, the Elves are specifically looking for a shipment of parabolas.
 
