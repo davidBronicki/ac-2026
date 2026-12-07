@@ -17,4 +17,6 @@ fn main() {
     println!("day4 p2: {}", day4::part2());
     println!("day5 p1: {}", day5::part1());
     println!("day5 p2: {}", day5::part2());
+    println!("day6 p1: {}", day6::part1());
+    println!("day6 p2: {:?}", day6::part2());
 }
