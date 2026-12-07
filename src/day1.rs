@@ -30,12 +30,12 @@ fn sorted_counts() -> Result<Vec<(u64, u64)>, String> {
     Ok(counts)
 }
 
-fn part1() -> Result<u64, String> {
+pub fn part1() -> Result<u64, String> {
     let counts = sorted_counts()?;
     Ok(counts.iter().rev().take(3).map(|item| item.0).product())
 }
 
-fn part2() -> Result<u64, String> {
+pub fn part2() -> Result<u64, String> {
     let counts = sorted_counts()?;
     Ok(counts.iter().take(3).map(|item| item.0).product())
 }

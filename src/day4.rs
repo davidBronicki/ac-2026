@@ -29,7 +29,7 @@ fn optimal_instructions(pattern: &str) -> u64 {
     pattern.len() as u64
 }
 
-fn part1() -> u64 {
+pub fn part1() -> u64 {
     let mut output = 0;
     for pattern in load_data() {
         output += optimal_instructions(&pattern);
@@ -37,7 +37,7 @@ fn part1() -> u64 {
     output
 }
 
-fn part2() -> u64 {
+pub fn part2() -> u64 {
     optimal_instructions(&load_data().join(""))
 }
 

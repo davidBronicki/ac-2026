@@ -82,7 +82,7 @@ impl Op {
     }
 }
 
-fn part1() -> u64 {
+pub fn part1() -> u64 {
     let ops: Vec<_> = load_data().into_iter().map(Op::from_str).collect();
     let mut found = HashSet::new();
     found.insert(0u64);
@@ -98,7 +98,7 @@ fn part1() -> u64 {
     found.iter().sum()
 }
 
-fn part2() -> u64 {
+pub fn part2() -> u64 {
     let ops: Vec<_> = load_data().into_iter().map(Op::from_str).collect();
     let mut prev_found = HashSet::new();
     let mut next_found = HashSet::new();

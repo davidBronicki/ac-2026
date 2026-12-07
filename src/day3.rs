@@ -13,7 +13,7 @@ fn load_data() -> Array2<u8> {
     data
 }
 
-fn part1() -> u64 {
+pub fn part1() -> u64 {
     let trees = load_data();
     let mut count = 0u64;
     for ((i, j), val) in trees.indexed_iter() {
@@ -36,7 +36,7 @@ fn part1() -> u64 {
     }
     count
 }
-fn part2() -> u64 {
+pub fn part2() -> u64 {
     let trees = load_data();
     let mut count = 0u64;
     for ((i1, j1), val) in trees.indexed_iter() {

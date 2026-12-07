@@ -29,11 +29,11 @@ fn part1_work(spots: Vec<i8>) -> u64 {
     dist as u64
 }
 
-fn part1() -> Result<u64, String> {
+pub fn part1() -> Result<u64, String> {
     Ok(part1_work(load_data("inputs/day2.txt")?))
 }
 
-fn part2() -> Result<u64, String> {
+pub fn part2() -> Result<u64, String> {
     let mut spots: Vec<_> = load_data("inputs/day2.txt")?
         .into_iter()
         .map(|e| if e == 0 { 6 } else { e })
