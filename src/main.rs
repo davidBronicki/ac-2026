@@ -4,6 +4,7 @@ mod day3;
 mod day4;
 mod day5;
 mod day6;
+mod day7;
 
 fn main() {
     println!("Hello, world!");
@@ -19,4 +20,6 @@ fn main() {
     println!("day5 p2: {}", day5::part2());
     println!("day6 p1: {}", day6::part1());
     println!("day6 p2: {:?}", day6::part2());
+    println!("day7 p1: {:?}", day7::part1());
+    println!("day7 p2: {:?}", day7::part2());
 }
