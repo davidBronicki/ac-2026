@@ -29,18 +29,19 @@ fn part1_work(spots: Vec<i8>) -> u64 {
     dist as u64
 }
 
-pub fn part1() -> Result<u64, String> {
-    Ok(part1_work(load_data("inputs/day2.txt")?))
+pub fn part1() -> u64 {
+    part1_work(load_data("inputs/day2.txt").unwrap())
 }
 
-pub fn part2() -> Result<u64, String> {
-    let mut spots: Vec<_> = load_data("inputs/day2.txt")?
+pub fn part2() -> u64 {
+    let mut spots: Vec<_> = load_data("inputs/day2.txt")
+        .unwrap()
         .into_iter()
         .map(|e| if e == 0 { 6 } else { e })
         .collect();
     spots.sort();
     let spots: Vec<_> = spots.into_iter().rev().map(|e| e.rem_euclid(6)).collect();
-    Ok(part1_work(spots))
+    part1_work(spots)
 }
 
 #[cfg(test)]
@@ -61,10 +62,10 @@ mod tests {
     }
     #[test]
     fn test_part1() -> Result<(), String> {
-        Ok(println!("{}", part1()?))
+        Ok(println!("{}", part1()))
     }
     #[test]
     fn test_part2() -> Result<(), String> {
-        Ok(println!("{}", part2()?))
+        Ok(println!("{}", part2()))
     }
 }

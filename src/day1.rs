@@ -30,14 +30,14 @@ fn sorted_counts() -> Result<Vec<(u64, u64)>, String> {
     Ok(counts)
 }
 
-pub fn part1() -> Result<u64, String> {
-    let counts = sorted_counts()?;
-    Ok(counts.iter().rev().take(3).map(|item| item.0).product())
+pub fn part1() -> u64 {
+    let counts = sorted_counts().unwrap();
+    counts.iter().rev().take(3).map(|item| item.0).product()
 }
 
-pub fn part2() -> Result<u64, String> {
-    let counts = sorted_counts()?;
-    Ok(counts.iter().take(3).map(|item| item.0).product())
+pub fn part2() -> u64 {
+    let counts = sorted_counts().unwrap();
+    counts.iter().take(3).map(|item| item.0).product()
 }
 
 #[cfg(test)]
@@ -50,10 +50,10 @@ mod tests {
     }
     #[test]
     fn test_day1_part1() -> Result<(), String> {
-        Ok(println!("{}", part1()?))
+        Ok(println!("{}", part1()))
     }
     #[test]
     fn test_day1_part2() -> Result<(), String> {
-        Ok(println!("{}", part2()?))
+        Ok(println!("{}", part2()))
     }
 }
